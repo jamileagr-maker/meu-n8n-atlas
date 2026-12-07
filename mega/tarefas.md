@@ -4,16 +4,20 @@
 
 Objetivo: falar com o Claude "solicite 12 latas de desengripante na etapa X" e a solicitação ser criada no Mega após confirmação. Mesmo para alterar, consultar e cancelar solicitação.
 
-## Jamile
-- [ ] 1. Logar no Mega no Chrome e rodar o prompt da extensão (`prompt-extensao-chrome.md`) — **primeira tarefa**
-- [ ] 2. Colar o resultado da extensão na conversa com o Claude Code (e os Excel exportados)
-- [ ] 3. Enviar a mensagem ao Douglas (TI) — conector MCP da Senior ou API SOAP + usuário de integração
-- [ ] 4. Passar os apelidos de insumos ("spray" = desengripante etc.)
-- [ ] 5. Definir padrões: etapa padrão, prazo de entrega, local de entrega
-- [ ] 6. Pedir à Senior o SSO do Mega Cloud (1 login só) e criar o atalho no PC/tablet
+## Jamile — o que preciso que você me envie
+- [ ] **EAP completa da New Garden**, com os nomes dos insumos como estão cadastrados no Mega (Excel ou PDF)
+- [ ] **Manual de solicitações**: o padrão de nome/descrição de uma solicitação criada no Mega
+- [ ] **Resultado da extensão do Chrome** (prompt em `prompt-extensao-chrome.md`), mais os Excel que ela exportar
+- [ ] **Padrões da solicitação:** etapa padrão, prazo de entrega, local de entrega
+- [ ] **Quem aprova** as solicitações da New Garden
+
+## Jamile — ações
+- [ ] Enviar a mensagem ao Douglas (TI): conector MCP da Senior ou API SOAP + usuário de integração (obra New Garden)
+- [ ] Pedir à Senior o SSO do Mega Cloud (1 login só) e criar o atalho no PC/tablet
 
 ## Claude
-- [ ] Organizar o dicionário: EAP da New Garden, insumos, aplicações, almoxarifados (a partir do mapeamento)
+- [ ] Montar o dicionário da New Garden: EAP, insumos (nome técnico do Mega), aplicações, almoxarifado
+- [ ] Aprender o manual de solicitações e gerar o nome/descrição de cada solicitação no padrão
 - [ ] Com a resposta do Douglas: montar caminho A (MCP oficial) ou B (API SOAP 705/706/710)
 - [ ] Comandos: criar / alterar / consultar / cancelar solicitação
 - [ ] (Fase 2) Aviso de recebimento

@@ -40,7 +40,7 @@ Indique o caminho do menu onde encontrou.
 - Fluxo de aprovação: quem aprova, se aparecer.
 
 ### 5. Solicitações recentes (para aprender o padrão)
-As últimas 20 solicitações da New Garden: número, data, obra, etapa, itens (código, descrição, unidade, quantidade), aplicação, status e se virou pedido.
+As últimas 20 solicitações da New Garden: número, data, **nome/descrição/observação da solicitação (texto exato, como foi digitado)**, obra, etapa, itens (código, descrição, unidade, quantidade), aplicação, status e se virou pedido.
 
 ### 6. Insumos que eu mais uso
 A partir das solicitações dos últimos 6 meses, a lista dos insumos mais solicitados: código, descrição completa, unidade e quantas vezes apareceu.
